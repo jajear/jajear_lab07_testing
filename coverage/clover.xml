@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1777025869391" clover="3.2.0">
+  <project timestamp="1777025869391" name="All files">
+    <metrics statements="126" coveredstatements="125" conditionals="107" coveredconditionals="102" methods="21" coveredmethods="21" elements="254" coveredelements="248" complexity="0" loc="126" ncloc="126" packages="1" files="9" classes="9"/>
+    <file name="bmi.js" path="C:\DTI\DTI241\jajear_lab07_testing\bmi.js">
+      <metrics statements="8" coveredstatements="8" conditionals="10" coveredconditionals="10" methods="1" coveredmethods="1"/>
+      <line num="2" count="8" type="cond" truecount="4" falsecount="0"/>
+      <line num="3" count="4" type="stmt"/>
+      <line num="6" count="4" type="stmt"/>
+      <line num="8" count="4" type="cond" truecount="2" falsecount="0"/>
+      <line num="9" count="3" type="cond" truecount="2" falsecount="0"/>
+      <line num="10" count="2" type="cond" truecount="2" falsecount="0"/>
+      <line num="11" count="1" type="stmt"/>
+      <line num="14" count="1" type="stmt"/>
+    </file>
+    <file name="calculator.js" path="C:\DTI\DTI241\jajear_lab07_testing\calculator.js">
+      <metrics statements="13" coveredstatements="13" conditionals="22" coveredconditionals="18" methods="1" coveredmethods="1"/>
+      <line num="4" count="12" type="cond" truecount="4" falsecount="0"/>
+      <line num="5" count="1" type="stmt"/>
+      <line num="7" count="11" type="cond" truecount="4" falsecount="0"/>
+      <line num="8" count="2" type="stmt"/>
+      <line num="11" count="9" type="cond" truecount="2" falsecount="0"/>
+      <line num="12" count="6" type="cond" truecount="2" falsecount="0"/>
+      <line num="13" count="4" type="cond" truecount="1" falsecount="1"/>
+      <line num="14" count="4" type="cond" truecount="1" falsecount="1"/>
+      <line num="15" count="4" type="cond" truecount="1" falsecount="1"/>
+      <line num="16" count="4" type="cond" truecount="1" falsecount="1"/>
+      <line num="17" count="4" type="cond" truecount="2" falsecount="0"/>
+      <line num="18" count="3" type="stmt"/>
+      <line num="21" count="1" type="stmt"/>
+    </file>
+    <file name="cart.js" path="C:\DTI\DTI241\jajear_lab07_testing\cart.js">
+      <metrics statements="28" coveredstatements="28" conditionals="19" coveredconditionals="19" methods="8" coveredmethods="8"/>
+      <line num="3" count="13" type="stmt"/>
+      <line num="4" count="13" type="stmt"/>
+      <line num="7" count="13" type="cond" truecount="2" falsecount="0"/>
+      <line num="8" count="1" type="stmt"/>
+      <line num="10" count="12" type="cond" truecount="2" falsecount="0"/>
+      <line num="11" count="1" type="stmt"/>
+      <line num="13" count="11" type="stmt"/>
+      <line num="16" count="9" type="stmt"/>
+      <line num="19" count="2" type="stmt"/>
+      <line num="20" count="2" type="cond" truecount="2" falsecount="0"/>
+      <line num="21" count="1" type="stmt"/>
+      <line num="23" count="1" type="stmt"/>
+      <line num="26" count="5" type="cond" truecount="2" falsecount="0"/>
+      <line num="27" count="1" type="stmt"/>
+      <line num="28" count="4" type="cond" truecount="2" falsecount="0"/>
+      <line num="29" count="2" type="stmt"/>
+      <line num="30" count="2" type="cond" truecount="2" falsecount="0"/>
+      <line num="31" count="1" type="stmt"/>
+      <line num="33" count="1" type="stmt"/>
+      <line num="37" count="5" type="stmt"/>
+      <line num="38" count="5" type="cond" truecount="2" falsecount="0"/>
+      <line num="39" count="1" type="stmt"/>
+      <line num="40" count="4" type="cond" truecount="2" falsecount="0"/>
+      <line num="41" count="2" type="stmt"/>
+      <line num="42" count="2" type="cond" truecount="2" falsecount="0"/>
+      <line num="43" count="1" type="stmt"/>
+      <line num="45" count="5" type="stmt"/>
+      <line num="49" count="1" type="stmt"/>
+    </file>
+    <file name="csvParser.js" path="C:\DTI\DTI241\jajear_lab07_testing\csvParser.js">
+      <metrics statements="17" coveredstatements="17" conditionals="11" coveredconditionals="11" methods="1" coveredmethods="1"/>
+      <line num="4" count="8" type="cond" truecount="2" falsecount="0"/>
+      <line num="5" count="2" type="stmt"/>
+      <line num="8" count="6" type="cond" truecount="2" falsecount="0"/>
+      <line num="9" count="1" type="stmt"/>
+      <line num="12" count="5" type="stmt"/>
+      <line num="13" count="5" type="stmt"/>
+      <line num="14" count="5" type="stmt"/>
+      <line num="16" count="5" type="stmt"/>
+      <line num="17" count="42" type="cond" truecount="2" falsecount="0"/>
+      <line num="18" count="4" type="stmt"/>
+      <line num="19" count="38" type="cond" truecount="4" falsecount="0"/>
+      <line num="20" count="7" type="stmt"/>
+      <line num="21" count="7" type="stmt"/>
+      <line num="23" count="31" type="stmt"/>
+      <line num="27" count="5" type="stmt"/>
+      <line num="28" count="5" type="stmt"/>
+      <line num="31" count="1" type="stmt"/>
+    </file>
+    <file name="fizzbuzz.js" path="C:\DTI\DTI241\jajear_lab07_testing\fizzbuzz.js">
+      <metrics statements="10" coveredstatements="10" conditionals="8" coveredconditionals="8" methods="1" coveredmethods="1"/>
+      <line num="2" count="13" type="stmt"/>
+      <line num="3" count="13" type="stmt"/>
+      <line num="4" count="13" type="cond" truecount="4" falsecount="0"/>
+      <line num="5" count="4" type="stmt"/>
+      <line num="7" count="9" type="cond" truecount="2" falsecount="0"/>
+      <line num="8" count="3" type="stmt"/>
+      <line num="10" count="6" type="cond" truecount="2" falsecount="0"/>
+      <line num="11" count="3" type="stmt"/>
+      <line num="13" count="3" type="stmt"/>
+      <line num="16" count="1" type="stmt"/>
+    </file>
+    <file name="shipping.js" path="C:\DTI\DTI241\jajear_lab07_testing\shipping.js">
+      <metrics statements="13" coveredstatements="13" conditionals="12" coveredconditionals="12" methods="1" coveredmethods="1"/>
+      <line num="4" count="10" type="cond" truecount="4" falsecount="0"/>
+      <line num="5" count="2" type="stmt"/>
+      <line num="9" count="8" type="cond" truecount="4" falsecount="0"/>
+      <line num="10" count="1" type="stmt"/>
+      <line num="13" count="7" type="stmt"/>
+      <line num="14" count="7" type="stmt"/>
+      <line num="17" count="7" type="cond" truecount="2" falsecount="0"/>
+      <line num="18" count="4" type="stmt"/>
+      <line num="19" count="3" type="cond" truecount="2" falsecount="0"/>
+      <line num="20" count="2" type="stmt"/>
+      <line num="22" count="1" type="stmt"/>
+      <line num="25" count="7" type="stmt"/>
+      <line num="28" count="1" type="stmt"/>
+    </file>
+    <file name="stack.js" path="C:\DTI\DTI241\jajear_lab07_testing\stack.js">
+      <metrics statements="11" coveredstatements="11" conditionals="4" coveredconditionals="4" methods="6" coveredmethods="6"/>
+      <line num="3" count="8" type="stmt"/>
+      <line num="6" count="11" type="stmt"/>
+      <line num="9" count="3" type="cond" truecount="2" falsecount="0"/>
+      <line num="10" count="1" type="stmt"/>
+      <line num="12" count="2" type="stmt"/>
+      <line num="15" count="3" type="cond" truecount="2" falsecount="0"/>
+      <line num="16" count="1" type="stmt"/>
+      <line num="18" count="2" type="stmt"/>
+      <line num="21" count="8" type="stmt"/>
+      <line num="24" count="6" type="stmt"/>
+      <line num="28" count="1" type="stmt"/>
+    </file>
+    <file name="thaiDate.js" path="C:\DTI\DTI241\jajear_lab07_testing\thaiDate.js">
+      <metrics statements="19" coveredstatements="18" conditionals="17" coveredconditionals="16" methods="1" coveredmethods="1"/>
+      <line num="4" count="7" type="stmt"/>
+      <line num="10" count="7" type="cond" truecount="2" falsecount="0"/>
+      <line num="11" count="1" type="stmt"/>
+      <line num="14" count="6" type="stmt"/>
+      <line num="15" count="6" type="cond" truecount="2" falsecount="0"/>
+      <line num="16" count="1" type="stmt"/>
+      <line num="19" count="5" type="stmt"/>
+      <line num="20" count="5" type="stmt"/>
+      <line num="21" count="5" type="stmt"/>
+      <line num="23" count="5" type="cond" truecount="4" falsecount="1"/>
+      <line num="24" count="0" type="stmt"/>
+      <line num="26" count="5" type="cond" truecount="4" falsecount="0"/>
+      <line num="27" count="1" type="stmt"/>
+      <line num="29" count="4" type="cond" truecount="4" falsecount="0"/>
+      <line num="30" count="1" type="stmt"/>
+      <line num="33" count="3" type="stmt"/>
+      <line num="34" count="3" type="stmt"/>
+      <line num="36" count="3" type="stmt"/>
+      <line num="39" count="1" type="stmt"/>
+    </file>
+    <file name="validator.js" path="C:\DTI\DTI241\jajear_lab07_testing\validator.js">
+      <metrics statements="7" coveredstatements="7" conditionals="4" coveredconditionals="4" methods="1" coveredmethods="1"/>
+      <line num="4" count="7" type="cond" truecount="2" falsecount="0"/>
+      <line num="5" count="1" type="stmt"/>
+      <line num="7" count="6" type="cond" truecount="2" falsecount="0"/>
+      <line num="8" count="1" type="stmt"/>
+      <line num="11" count="5" type="stmt"/>
+      <line num="12" count="5" type="stmt"/>
+      <line num="15" count="1" type="stmt"/>
+    </file>
+  </project>
+</coverage>
