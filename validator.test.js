@@ -9,11 +9,11 @@ test('valid simple email returns true', () => {
 });
 
 test('valid email with dots returns true', () => {
-    expect(validateEmail('john.doe@gmail.com')).toBe('true');
+    expect(validateEmail('john.doe@gmail.com')).toBe(true);
 });
 
 test('missing @ sign returns false', () => {
-    expect(validateEmail("@userexample.com")).toBe('false');
+    expect(validateEmail('userexample.com')).toBe(false);
 });
 
 test('empty string returns false', () => {
